@@ -1,0 +1,35 @@
+# Copyright
+* Include copyright information as the first line of the file (commented out).
+* Follow the `Copyright (c) 2019, 2020 IBM Corporation and others.` format, where 2019 was the original year of publication, and 2020 was the year of the latest year the doc was updated.
+
+# Features
+* Write features in plain text (not monospaced).
+* Avoid using specific feature versions whenever possible.
+* Link to features the first time you mention them.
+* When linking to a generalized feature (no specific version), use the feature macro without the version number so that it defaults to the most recent version. Only use the macro with the version if it actually matters. 
+
+# File names
+* Write meaningful file names that give users an idea of what information is contained in the topic.
+* Use all lowercase letters, and use hyphens (not underscores) to separate words.
+* Don't use special characters or spaces.
+* Open Liberty should be hyphenated in file names (i.e., `open-liberty`).
+
+# Links
+## When to include links
+* Include links in the OL docs when the information on the linked-to page provides beneficial and relevant information that is out of the scope of that particular topic. This might include:
+  - Background information
+  - Advanced information
+  - Reference information
+* Empathize with the user when thinking about which links to include. Don't just dump a ton of links at the end of the topic.
+* Before finalizing a new topic, search the OL docs and guides to ensure that you haven't overlooked any related topics that would be valuable to the user.
+
+## Editorial linking information
+* Embed links rather than list them at the end of the topic whenever possible.
+* Write link text to accurately reflect where the link will take the user.
+* Link deeper into other content when it makes sense. 
+* When linking to a guide, let the user know that the link takes them to a guide (e.g., "To learn how to provide system and application metrics from a microservice with MicroProfile Metrics, check out the [Providing metrics from a microservice](https://openliberty.io/guides/microprofile-metrics.html) guide.").
+
+## Technical linking information
+* When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions. 
+* When linking to a configuration element (for `server.xml`), use the macro.
+* When linking to other topics in the OL docs, use relative links (not absolute links).
