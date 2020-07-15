@@ -12,7 +12,7 @@
 * Write meaningful file names that give users an idea of what information is contained in the topic.
 * Use all lowercase letters, and use hyphens (not underscores) to separate words.
 * Don't use special characters or spaces.
-* Only use gerunds if the topic is a task (i.e., `configuring-spnego-auth.adoc`)
+* Only use gerunds if the topic is a task (i.e., `configuring-spnego-authentication.adoc`)
 * Open Liberty should be hyphenated in file names (i.e., `open-liberty`).
 
 # Links
