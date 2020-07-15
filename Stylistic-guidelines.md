@@ -12,7 +12,7 @@
 * Write meaningful file names that give users an idea of what information is contained in the topic.
 * Use all lowercase letters, and use hyphens (not underscores) to separate words.
 * Don't use special characters or spaces.
-* Only use gerunds if the topic is a task (i.e., `configuring-spnego-authentication.adoc`)
+* Only use gerunds if the topic is a task (i.e., `configuring-spnego-authentication.adoc`).
 * Open Liberty should be hyphenated in file names (i.e., `open-liberty`).
 
 # Links
@@ -34,3 +34,7 @@
 * When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions. 
 * When linking to a configuration element (for `server.xml`), use the macro.
 * When linking to other topics in the OL docs, use relative links (not absolute links).
+
+# Topic titles
+* Only use gerunds if the topic is a task (i.e., "Configuring SPNEGO authentication").
+* Use a title alias in the navigation if the title is long and can be effectively shortened.
