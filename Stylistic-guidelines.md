@@ -38,3 +38,39 @@
 # Topic titles
 * Only use gerunds if the topic is a task (i.e., "Configuring SPNEGO authentication").
 * Use a title alias in the navigation if the title is long and can be effectively shortened.
+
+# Images
+All images should include title and alt text. If possible, alt text should describe what the image shows in 50 characters or less. If a longer description is necessary you can incorporate it into the regular page content before or after the image. In asciidoc, the title is used to generate the caption if no caption is specified.
+Here is an example of the syntax to add alt text and a title for an image:
+
+```
+.A coastal sunset
+image::/docs/img/sunset.jpg[an image showing a sunset at the beach]
+```
+
+In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the path top the image.
+
+See the [full asciidoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images)
+
+# Tables
+All tables should include a title, caption, and header row. In asciidoc, the title is used to generate the caption if no caption is specified. Here is an example of a simple table with title/caption, header, and header:
+
+```
+[%header]
+.A formal table
+|===
+|Name of Column 1 |Name of Column 2
+
+
+|Cell in column 1, row 1
+|Cell in column 2, row 1
+
+
+|Cell in column 1, row 2
+|Cell in column 2, row 2
+|===
+```
+
+The `[%header]` annotation specifies the first table row as the header. The title, specified after the period, is used to build the html caption. For asciidoc table syntax, see: 
+* [Asciidoc table syntax](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#tables)
+* [Asciidoc table caption info](https://asciidoctor.org/docs/user-manual/#table-caption)
