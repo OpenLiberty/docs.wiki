@@ -40,15 +40,17 @@
 * Use a title alias in the navigation if the title is long and can be effectively shortened.
 
 # Images
+In the Antora framework, images are stored within the modules where they appear. Images are stored in a special directory called `images`, within a parent directory called `assets`. For example, for docs in the `ROOT` module, images would be stored in `ROOT/assets/images`. With this directory structure, you don't need to specify a path to the image in the doc syntax, you can just specify the file name. For example, `image::image-filename.png[]`. For more information on images in Antora, see [Image files](https://docs.antora.org/antora/2.0/modules/#images-dir)
+
 All images should include title and alt text. If possible, alt text should describe what the image shows in 50 characters or less. If a longer description is necessary you can incorporate it into the regular page content before or after the image. In asciidoc, the title is used to generate the caption if no caption is specified.
 Here is an example of the syntax to add alt text and a title for an image:
 
 ```
 .A coastal sunset
-image::/docs/img/sunset.jpg[an image showing a sunset at the beach]
+image::sunset.jpg[an image showing a sunset at the beach]
 ```
 
-In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the path top the image.
+In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the image file.
 
 See the [full asciidoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images)
 
