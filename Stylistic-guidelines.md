@@ -55,9 +55,11 @@ In this example, the title (A coastal sunset) is specified on the line before th
 See the [full asciidoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images)
 
 # Tables
-All tables should include a title, caption, and header row. In asciidoc, the title is used to generate the caption if no caption is specified. Here is an example of a simple table with title/caption, header, and header:
+All tables should include a title, caption, and header row. In asciidoc, the title is used to generate the caption if no caption is specified. Also, make sure to include a text introduction to the table. Here is an example of a simple table with text introduction, title/caption, and header:
 
 ```
+The following table shows the syntax for a two column table
+
 .A formal table
 [%header]
 |===
