@@ -58,8 +58,8 @@ See the [full asciidoc image syntax in the quick reference guide](https://asciid
 All tables should include a title, caption, and header row. In asciidoc, the title is used to generate the caption if no caption is specified. Here is an example of a simple table with title/caption, header, and header:
 
 ```
-[%header]
 .A formal table
+[%header]
 |===
 |Name of Column 1 |Name of Column 2
 
