@@ -6,15 +6,15 @@ We're putting the example config in these generated feature docs to avoid duplic
 The Examples section we're adding to the generated feature doc is not however meant to be a task topic. If there is a valid need for a procedure to be documented, raise a new issue with as much information as you have about why it's necessary and that can then be prioritized separately. The Examples section should only be example config and what it shows.
 
 ## How
-In the source on GitHub (https://github.com/OpenLiberty/docs/tree/master/ref/feature), there is a 'gen' folder containing .gendoc files which contain the basic generated page.
+In [the source on GitHub](https://github.com/OpenLiberty/docs/tree/master/ref/feature), there is a 'gen' folder containing .gendoc files which contain the basic generated page.
 To create an Examples section for a page, create a folder with the same name as the feature (e.g., `federatedRegistry`). Then, in the folder the examples file is named `examples.adoc`. You can also include an optional `description.adoc` file which provides an extended description after the generated first sentence in the topic.
 
-For example: https://github.com/OpenLiberty/docs/blob/master/ref/feature/jdbc/examples.adoc is included by the gen doc that builds the JDBC feature doc: https://www.openliberty.io/docs/20.0.0.8/reference/feature/jdbc-4.3.html
+For example: https://github.com/OpenLiberty/docs/blob/master/ref/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/20.0.0.8/reference/feature/jdbc-4.3.html)
 
-The `.gendoc` files are generated from properties files in the Liberty runtime build. For example, the Social Login feature's source file is here: https://github.com/OpenLiberty/open-liberty/blob/126da86228b50d070f5672126d9878770e13787f/dev/com.ibm.websphere.appserver.features/visibility/public/socialLogin-1.0/resources/l10n/com.ibm.websphere.appserver.socialLogin-1.0.properties
+The `.gendoc` files are generated from properties files in the Liberty runtime build. For example, here's [the Social Login feature's source file](https://github.com/OpenLiberty/open-liberty/blob/126da86228b50d070f5672126d9878770e13787f/dev/com.ibm.websphere.appserver.features/visibility/public/socialLogin-1.0/resources/l10n/com.ibm.websphere.appserver.socialLogin-1.0.properties).
 
 
-Writing style
+### Writing style
 
 Start by identifying which are the most important/likely/common config examples that a user might need. Put the examples in order of likelihood of being needed. Make sure they (and especially the first example) are as simple as possible; the minimal config needed to make each thing work.
 
@@ -40,7 +40,7 @@ Link to relevant Open Liberty topics and guides where appropriate.
 Ultimately, make sure that the Examples section is useful to the target reader in the most common scenarios.
 
 
-## Writing guidance for extended description
+### Writing guidance for extended description
 The first sentence (usually just the one) of the topic is set in the feature's properties file (in the runtime build). If you think it could be worded better, do a PR to the properties file. However, if you think the feature could be better described in a longer form, you can optionally add a paragraph of 'extended description' in a similar way as for the examples (https://github.com/lauracowen/docs/blob/sociallogin/ref/feature/description/socialLogin.description)
 
 ## Code example checklist
