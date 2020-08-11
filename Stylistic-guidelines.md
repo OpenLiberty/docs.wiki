@@ -79,17 +79,17 @@ The `[%header]` annotation specifies the first table row as the header. The titl
 * [Asciidoc table syntax](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#tables)
 * [Asciidoc table caption info](https://asciidoctor.org/docs/user-manual/#table-caption)
 
-## "See also" link sections
+# "See also" link sections
 
 You can add a `See also` section to the end of a topic to list helpful links. If possible, it's better to put links in the body of a topic, where you can also give context for why the user should care about the linked topic. Generally, the `See also` section should contain links that are relevant to the topic but not mentioned in the body of the topic. In some cases, you can include the same link in the body of the topic and in the `See also` section, particularly if the linked topic is closely related or contains direct supporting info for the topic that you are linking from.
 
 Put `See also` links in a bulleted list, unless there is only one item to list. Do not include any supporting/introductory text for the links, unless the title of the linked topic does not make it clear why the information is relevant. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
 
-### Links to guides
+## Links to guides
 For links to Open Liberty guides, preface the title with the word `Guide:`, for example, Guide:[Testing a MicroProfile or Jakarta EE application](https://openliberty.io/guides/microshed-testing.html)
 
-### Links to blogs
+## Links to blogs
 For links to Open Liberty blogs, preface the title with the word `Blog:`, for example, Blog: [How to analyze Open Liberty Logs with Splunk](https://openliberty.io/blog/2020/05/27/how-to-analyze-open-liberty-logs-with-splunk.html). If you are linking to a section of a release blog post, use the section title as the link text, for example, Blog: [HTTP access log fields in JSON logs](https://openliberty.io/blog/2020/07/30/json-logging-open-liberty-20008.html#accessJSON).
 
-### Links to external sites
+## Links to external sites
 If you need to link to an external site for more information on a product, specification, protocol etc, whenever possible link directly to the original source of information rather than a third party source. For information about a product or technology, link directly to the vendor or open source project. 
