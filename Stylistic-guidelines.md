@@ -86,10 +86,18 @@ You can add a `See also` section to the end of a topic to list helpful links. If
 Put `See also` links in a bulleted list, unless there is only one item to list. Do not include any supporting/introductory text for the links, unless the title of the linked topic does not make it clear why the information is relevant. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
 
 ## Links to guides
-For links to Open Liberty guides, preface the title with the word `Guide:`, for example, Guide:[Testing a MicroProfile or Jakarta EE application](https://openliberty.io/guides/microshed-testing.html)
+For links to Open Liberty guides, preface the title with the word `Guide:`, for example: 
+
+Guide: [Testing a MicroProfile or Jakarta EE application](https://openliberty.io/guides/microshed-testing.html)
 
 ## Links to blogs
-For links to Open Liberty blogs, preface the title with the word `Blog:`, for example, Blog: [How to analyze Open Liberty Logs with Splunk](https://openliberty.io/blog/2020/05/27/how-to-analyze-open-liberty-logs-with-splunk.html). If you are linking to a section of a release blog post, use the section title as the link text, for example, Blog: [HTTP access log fields in JSON logs](https://openliberty.io/blog/2020/07/30/json-logging-open-liberty-20008.html#accessJSON).
+For links to Open Liberty blogs, preface the title with the word `Blog:`, for example: 
+
+Blog: [How to analyze Open Liberty Logs with Splunk](https://openliberty.io/blog/2020/05/27/how-to-analyze-open-liberty-logs-with-splunk.html). 
+
+If you are linking to a section of a release blog post, use the section title as the link text, for example: 
+
+Blog: [HTTP access log fields in JSON logs](https://openliberty.io/blog/2020/07/30/json-logging-open-liberty-20008.html#accessJSON).
 
 ## Links to external sites
 If you need to link to an external site for more information on a product, specification, protocol etc, whenever possible link directly to the original source of information rather than a third party source. For information about a product or technology, link directly to the vendor or open source project. 
