@@ -31,11 +31,11 @@ All images should include title and alt text. If possible, alt text should descr
 Here is an example of the syntax to add alt text and a title for an image:
 
 ```
-.A coastal sunset
-image::sunset.jpg[an image showing a sunset at the beach]
+.A mountain sunrise
+image::sunset.jpg[an image showing a sunset in the mountains]
 ```
 
-In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the image file.
+In this example, the title (A mountain sunrise) is specified on the line before the image, after a period. The alt text is specified in square brackets after the image file.
 
 See the [full AsciiDoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images).
 
@@ -59,11 +59,11 @@ See the [full AsciiDoc image syntax in the quick reference guide](https://asciid
 * When linking to a configuration element (for `server.xml`), use the macro.
 * When linking to other topics in the OL docs, use relative links (not absolute links).
 
-# "See also" link sections
+## "See also" link sections
 
-You can add a `See also` section to the end of a topic to list helpful links. If possible, it's better to put links in the body of a topic, where you can also give context for why the user should care about the linked topic. Generally, the `See also` section should contain links that are relevant to the topic but not mentioned in the body of the topic. In some cases, you can include the same link in the body of the topic and in the `See also` section, particularly if the linked topic is closely related or contains direct supporting info for the topic that you are linking from.
+You can add a `See also` section to the end of a topic to list helpful links. If possible, it's better to put links in the body of a topic, where you can also give context for why the user should care about the linked topic. Generally, the `See also` section should contain links that are relevant to the topic but not mentioned in the body of the topic. However, if in the body of your topic you link to a specific section of another topic, you can include a link to the entire topic in `See also`.
 
-Put `See also` links in a bulleted list, unless there is only one item to list. Do not include any supporting/introductory text for the links, unless the title of the linked topic does not make it clear why the information is relevant. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
+Put `See also` links in a bulleted list, unless there is only one item to list. Each bullet should contain only the title of the link destination; do not include any other supporting or introductory text. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
 
 ## Links to guides
 For links to Open Liberty guides, preface the title with the word `Guide:`, for example: 
