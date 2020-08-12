@@ -1,3 +1,12 @@
+[Copyright](#copyright)  
+[Features](#features)  
+[File names](#file-names)  
+[Images](#images)  
+[Links](#links)  
+["See also" links](#see-also-link-sections)  
+[Tables](#tables)  
+[Topic titles](#topic-titles)  
+
 # Copyright
 * Include copyright information as the first line of the file (commented out).
 * Follow the `Copyright (c) 2019, 2020 IBM Corporation and others.` format, where 2019 was the original year of publication, and 2020 was the year of the latest year the doc was updated.
@@ -14,6 +23,21 @@
 * Don't use special characters or spaces.
 * Only use gerunds if the topic is a task (i.e., `configuring-spnego-authentication.adoc`).
 * Open Liberty should be hyphenated in file names (i.e., `open-liberty`).
+
+# Images
+In the Antora framework, images are stored within the modules where they appear. Images are stored in a special directory called `images`, within a parent directory called `assets`. For example, for docs in the `ROOT` module, images would be stored in `ROOT/assets/images`. With this directory structure, you don't need to specify a path to the image in the doc syntax, you can just specify the file name. For example, `image::image-filename.png[]`. For more information on images in Antora, see [Image files](https://docs.antora.org/antora/2.0/modules/#images-dir)
+
+All images should include title and alt text. If possible, alt text should describe what the image shows in 50 characters or less. If a longer description is necessary you can incorporate it into the regular page content before or after the image. In AsciiDoc, the title is used to generate the caption if no caption is specified.
+Here is an example of the syntax to add alt text and a title for an image:
+
+```
+.A coastal sunset
+image::sunset.jpg[an image showing a sunset at the beach]
+```
+
+In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the image file.
+
+See the [full AsciiDoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images).
 
 # Links
 ## When to include links
@@ -34,50 +58,6 @@
 * When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions. 
 * When linking to a configuration element (for `server.xml`), use the macro.
 * When linking to other topics in the OL docs, use relative links (not absolute links).
-
-# Topic titles
-* Only use gerunds if the topic is a task (i.e., "Configuring SPNEGO authentication").
-* Use a title alias in the navigation if the title is long and can be effectively shortened.
-
-# Images
-In the Antora framework, images are stored within the modules where they appear. Images are stored in a special directory called `images`, within a parent directory called `assets`. For example, for docs in the `ROOT` module, images would be stored in `ROOT/assets/images`. With this directory structure, you don't need to specify a path to the image in the doc syntax, you can just specify the file name. For example, `image::image-filename.png[]`. For more information on images in Antora, see [Image files](https://docs.antora.org/antora/2.0/modules/#images-dir)
-
-All images should include title and alt text. If possible, alt text should describe what the image shows in 50 characters or less. If a longer description is necessary you can incorporate it into the regular page content before or after the image. In asciidoc, the title is used to generate the caption if no caption is specified.
-Here is an example of the syntax to add alt text and a title for an image:
-
-```
-.A coastal sunset
-image::sunset.jpg[an image showing a sunset at the beach]
-```
-
-In this example, the title (A coastal sunset) is specified on the line before the image, after a period. The alt text is specified in square brackets after the image file.
-
-See the [full asciidoc image syntax in the quick reference guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#images)
-
-# Tables
-All tables should include a title, caption, and header row. In asciidoc, the title is used to generate the caption if no caption is specified. Also, make sure to include a text introduction to the table. Here is an example of a simple table with text introduction, title/caption, and header:
-
-```
-The following table shows the syntax for a two column table
-
-.A formal table
-[%header]
-|===
-|Name of Column 1 |Name of Column 2
-
-
-|Cell in column 1, row 1
-|Cell in column 2, row 1
-
-
-|Cell in column 1, row 2
-|Cell in column 2, row 2
-|===
-```
-
-The `[%header]` annotation specifies the first table row as the header. The title, specified after the period, is used to build the html caption. For asciidoc table syntax, see: 
-* [Asciidoc table syntax](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#tables)
-* [Asciidoc table caption info](https://asciidoctor.org/docs/user-manual/#table-caption)
 
 # "See also" link sections
 
@@ -100,4 +80,33 @@ If you are linking to a section of a release blog post, use the section title as
 Blog: [HTTP access log fields in JSON logs](https://openliberty.io/blog/2020/07/30/json-logging-open-liberty-20008.html#accessJSON).
 
 ## Links to external sites
-If you need to link to an external site for more information on a product, specification, protocol etc, whenever possible link directly to the original source of information rather than a third party source. For information about a product or technology, link directly to the vendor or open source project. 
+If you need to link to an external site for more information on a product, specification, protocol, etc., whenever possible link directly to the original source of information rather than a third party source. For information about a product or technology, link directly to the vendor or open source project. 
+
+# Tables
+All tables should include a title, caption, and header row. In AsciiDoc, the title is used to generate the caption if no caption is specified. Also, make sure to include a text introduction to the table. Here is an example of a simple table with text introduction, title/caption, and header:
+
+```
+The following table shows the syntax for a two-column table:
+
+.A formal table
+[%header]
+|===
+|Name of Column 1 |Name of Column 2
+
+
+|Cell in column 1, row 1
+|Cell in column 2, row 1
+
+
+|Cell in column 1, row 2
+|Cell in column 2, row 2
+|===
+```
+
+The `[%header]` annotation specifies the first table row as the header. The title, specified after the period, is used to build the HTML caption. For AsciiDoc table syntax, see: 
+* [AsciiDoc table syntax](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#tables)
+* [AsciiDoc table caption info](https://asciidoctor.org/docs/user-manual/#table-caption)
+
+# Topic titles
+* Only use gerunds if the topic is a task (i.e., "Configuring SPNEGO authentication").
+* Use a title alias in the navigation if the title is long and can be effectively shortened.
