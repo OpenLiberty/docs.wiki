@@ -59,7 +59,7 @@ See the [full AsciiDoc image syntax in the quick reference guide](https://asciid
 * When linking to a configuration element (for `server.xml`), use the macro.
 * When linking to other topics in the OL docs, use relative links (not absolute links).
 
-## "See also" link sections
+# "See also" link sections
 
 You can add a `See also` section to the end of a topic to list helpful links. If possible, it's better to put links in the body of a topic, where you can also give context for why the user should care about the linked topic. Generally, the `See also` section should contain links that are relevant to the topic but not mentioned in the body of the topic. However, if in the body of your topic you link to a specific section of another topic, you can include a link to the entire topic in `See also`.
 
@@ -88,7 +88,7 @@ All tables should include a title, caption, and header row. In AsciiDoc, the tit
 ```
 The following table shows the syntax for a two-column table:
 
-.A formal table
+.A proper table
 [%header]
 |===
 |Name of Column 1 |Name of Column 2
