@@ -63,7 +63,7 @@ See the [full AsciiDoc image syntax in the quick reference guide](https://asciid
 
 You can add a `See also` section to the end of a topic to list helpful links. If possible, it's better to put links in the body of a topic, where you can also give context for why the user should care about the linked topic. Generally, the `See also` section should contain links that are relevant to the topic but not mentioned in the body of the topic. However, if in the body of your topic you link to a specific section of another topic, you can include a link to the entire topic in `See also`.
 
-Put `See also` links in a bulleted list, unless there is only one item to list. Each bullet should contain only the title of the link destination; do not include any other supporting or introductory text. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
+Put `See also` links in a bulleted list, unless there is only one item to list. Each bullet should contain only the title of the link destination. Do not include any other supporting or introductory text. If only a particular section of a topic is relevant, use an anchor to link directly to that section and include the section title in the link text.
 
 ## Links to guides
 For links to Open Liberty guides, preface the title with the word `Guide:`, for example: 
