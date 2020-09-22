@@ -4,13 +4,12 @@ To provide example configurations that users commonly need and can therefore cop
 The Examples section should be a task topic. If there is a valid need for a procedure to be documented, raise a new issue with as much information as you have about why it's necessary and that can then be prioritized separately. The Examples section should only be example configuration and and an explanation of what it shows.
 
 ## How
-In [the source on GitHub](https://github.com/OpenLiberty/docs/tree/master/ref/feature), there is a 'gen' folder containing .gendoc files which contain the basic generated page.
+In [the source on GitHub](https://github.com/OpenLiberty/docs/tree/master/ref/feature), there is a `gen` folder containing .gendoc files which contain the basic generated page.
 To create an Examples section for a page, create a folder with the same name as the feature (e.g., `federatedRegistry`). Then, in that folder, create an examples file named `examples.adoc`. You can also include an optional `description.adoc` file which provides an extended description after the generated first sentence in the topic.
 
 For example: https://github.com/OpenLiberty/docs/blob/master/ref/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/20.0.0.8/reference/feature/jdbc-4.3.html)
 
 The `.gendoc` files are generated from properties files in the Liberty runtime build. For example, here's [the Social Login feature's source file](https://github.com/OpenLiberty/open-liberty/blob/126da86228b50d070f5672126d9878770e13787f/dev/com.ibm.websphere.appserver.features/visibility/public/socialLogin-1.0/resources/l10n/com.ibm.websphere.appserver.socialLogin-1.0.properties).
-
 
 ### Writing style
 
@@ -31,6 +30,12 @@ Avoid being instructional: these are config examples with descriptions about wha
 
 Ultimately, make sure that the Examples section is useful to the target reader in the most common scenarios.
 
+### If multiple features must be enabled 
+If a user must enable multiple features for a particular configuration example to work, use the following format to explain. In this example, write the feature names in plain text (not monospaced):
+
+To enable this configuration, in addition to enabling the `x` feature, you must also enable the `y` feature and the `z` feature in your `server.xml` file:
+
+For an example, see the [**Viewing and validating Cloudant databases** section of the Cloudant Integration feature doc](https://draft-openlibertyio.mybluemix.net/docs/latest/reference/feature/cloudant-1.0.html).
 
 ### Writing guidance for extended description
 The first sentence (usually just the one) of the topic is set in the feature's properties file (in the runtime build). If you think it could be worded better, do a PR to the properties file. However, if you think the feature could be better described in a longer form, you can optionally add a paragraph of 'extended description' in a similar way as for the examples (https://github.com/lauracowen/docs/blob/sociallogin/ref/feature/description/socialLogin.description)
@@ -49,4 +54,3 @@ In addition to the preceding guidance, edit your code examples to consider the f
 ## Examples
 * [Java Database Connectivity](https://www.openliberty.io/docs/20.0.0.8/reference/feature/jdbc-4.3.html)
 * [Social Media Login](https://www.openliberty.io/docs/20.0.0.8/reference/feature/socialLogin-1.0.html)
-
