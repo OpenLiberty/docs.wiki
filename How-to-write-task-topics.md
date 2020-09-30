@@ -1,7 +1,7 @@
 The following guidance applies specifically to task topics for the Open Liberty docs. For general guidance on writing task topics, see [Developing Quality Technical Information, Ch. 3 Task Orientation](https://learning.oreilly.com/library/view/developing-quality-technical/9780133119046/ch03.html).
 
 ## Make sure your topic is focused on a user goal, rather than just a functional task.
-The topic title and orientation should emphasize the goal a user wants to achieve, not the tools or functions necessary to achieve the goal. For example: _Connecting to a remote datasource_  rather than _Using the JDBC feature_. 
+The topic title and orientation should emphasize the goal a user wants to achieve, not the tools or functions necessary to achieve the goal. For example: _Connecting to a remote datasource_ rather than _Using the JDBC feature_. 
 ## Write tasks that are useful to the majority of users. 
 Whether it's the majority of users overall or at the majority of users of a particular technology, focus on the 80% rather than the 20%. Don't document alternatives or edge cases.
 ## Keep the user's perspective at the forefront.
