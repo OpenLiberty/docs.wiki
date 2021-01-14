@@ -4,12 +4,14 @@ To provide example configurations that users commonly need and can therefore cop
 The Examples section should be a task topic. If there is a valid need for a procedure to be documented, raise a new issue with as much information as you have about why it's necessary and that can then be prioritized separately. The Examples section should only be example configuration and and an explanation of what it shows.
 
 ## How
-In [the source on GitHub](https://github.com/OpenLiberty/docs/tree/master/ref/feature), there is a `gen` folder containing .gendoc files which contain the basic generated page.
-To create an Examples section for a page, create a folder with the same name as the feature (e.g., `federatedRegistry`). Then, in that folder, create an examples file named `examples.adoc`. You can also include an optional `description.adoc` file which provides an extended description after the generated first sentence in the topic.
 
-For example: https://github.com/OpenLiberty/docs/blob/master/ref/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/20.0.0.8/reference/feature/jdbc-4.3.html)
+To create an **Examples** section for a page, create a folder in the `modules/reference/pages/feature/` directory with the same name as the feature (for example, `modules/reference/pages/feature/federatedRegistry`). Then, in that folder, create an examples file named `examples.adoc`. You can also include an optional `description.adoc` file that provides an extended description after the generated first sentence in the topic. 
 
-The `.gendoc` files are generated from properties files in the Liberty runtime build. For example, here's [the Social Login feature's source file](https://github.com/OpenLiberty/open-liberty/blob/126da86228b50d070f5672126d9878770e13787f/dev/com.ibm.websphere.appserver.features/visibility/public/socialLogin-1.0/resources/l10n/com.ibm.websphere.appserver.socialLogin-1.0.properties).
+For example: https://github.com/OpenLiberty/docs/blob/vNext/modules/reference/pages/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/latest/reference/feature/jdbc-4.3.html)
+
+In the rare case that you need to create an example or description that is only valid for certain versions of a feature, include the feature version in the name of the folder, for example `modules/reference/pages/feature/federatedRegistry-1.0/examples.adoc`.
+
+The `.gendoc` files are generated from properties files in the Liberty runtime build. For example, here's [the Social Login feature's source file](https://github.com/OpenLiberty/open-liberty/blob/126da86228b50d070f5672126d9878770e13787f/dev/com.ibm.websphere.appserver.features/visibility/public/socialLogin-1.0/resources/l10n/com.ibm.websphere.appserver.socialLogin-1.0.properties). Any edits to the generated description of a feature must be made in a PR to this repo and approved by the Open Liberty development team. 
 
 ### Writing style
 
