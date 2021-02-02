@@ -19,8 +19,9 @@
   * The first time a feature is mentioned in a topic.
   * If you're specifically talking about enabling a feature. For example, "Enable SPNEGO web authentication by adding the [SPNEGO feature](https://openliberty.io/docs/latest/reference/feature/spnego-1.0.html) (`spnego-1.0`) to your `server.xml` file."
 * ~~When linking to a generalized feature (no specific version), use the feature macro without the version number so that it defaults to the most recent version.~~  
-  * The syntax for the feature macro is: `feature:${code-name-of-feature-w/out-version#}[display=${text name of feature}]`
+  * ~~The syntax for the feature macro is: `feature:${code-name-of-feature-w/out-version#}[display=${text name of feature}]`
 so for example, MicroProfile Health is: `feature:mpHealth[display=MicroProfile Health]`~~
+  * There is a bug in the feature macros that is being addressed in this issue:  https://github.com/OpenLiberty/openliberty.io/issues/2029. Until this issue is resolved, use the regular Antora link syntax to link directly to the latest version of a feature unless you are specifically addressing a different feature version, in which case link to that version instead.
 
 
 # File names
