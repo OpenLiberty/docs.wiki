@@ -43,7 +43,7 @@ For an example, see the [**Viewing and validating Cloudant databases** section o
 - Make sure each example has a descriptive heading that explains the user goal that is accomplished by the code in the example. 
 - Be as specific as possible while keeping the headings concise
 - Use short declarative phrases for the headings. Do not use gerunds or noun phrases.
-- Make sure headings on the same page are paralell (If you follow the previous bullet point they will be).
+- Make sure headings on the same page are parallel (If you follow the previous bullet point they will be).
 
 See the [LDAP User Registry](https://draft-openlibertyio.mybluemix.net/docs/latest/reference/feature/ldapRegistry-3.0.html) feature for relevant examples
 
