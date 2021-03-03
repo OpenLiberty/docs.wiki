@@ -45,7 +45,7 @@ For an example, see the [**Viewing and validating Cloudant databases** section o
 - Use short declarative phrases for the headings. Do not use gerunds or noun phrases.
 - Make sure headings on the same page are paralell (If you follow the previous bullet point they will be).
 
-See the [Application security](https://draft-openlibertyio.mybluemix.net/docs/latest/reference/feature/appSecurity-3.0.html) feature for relevant examples
+See the [LDAP User Registry](https://draft-openlibertyio.mybluemix.net/docs/latest/reference/feature/ldapRegistry-3.0.html) feature for relevant examples
 
 ### Writing guidance for extended description
 The first sentence (usually just the one) of the topic is set in the feature's properties file (in the runtime build). If you think it could be worded better, do a PR to the properties file. However, if you think the feature could be better described in a longer form, you can optionally add a paragraph of 'extended description' in a similar way as for the examples (https://github.com/lauracowen/docs/blob/sociallogin/ref/feature/description/socialLogin.description)
