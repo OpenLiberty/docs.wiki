@@ -65,7 +65,7 @@ See the [full AsciiDoc image syntax in the quick reference guide](https://asciid
 ## Technical linking information
 * When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions. 
 * When linking to a configuration element (for `server.xml`), use the macro.
-* When linking to other topics in the OL docs, use relative links (not absolute links).
+* When linking to other topics in the OL docs, use relative links, for example, for Server Configuration Overview topic use `xref:reference:config/server-configuration-overview.adoc` (not absolute links).
 
 # "See also" link sections
 
