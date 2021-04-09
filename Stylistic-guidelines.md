@@ -69,7 +69,7 @@ Unversioned feature macros default to the latest version of the feature. To targ
 `feature:featureName-x.x[display=Feature Name]`
 * When linking to a feature configuration element, use the macro: `config:elementName[display=elementName]`
 * When linking to other topics in the OL docs, use relative links, not absolute links. For example, For the MicroProfile Overview topic, use `xref:microprofile.adoc[MicroProfile Overview]`. Note that the main Open Liberty topics and the Reference section topics are in separate [Antora modules](https://docs.antora.org/antora/2.0/modules/), `ROOT` and `reference`. If you need to link from a topic in one module to a topic in a different module, you must include the module name, as well as any subfolders other than `/pages`, in the relative link. The `/pages` subfolder is part of the Antora framework and does not have to be included in the link. 
-For example, to link to the Server Configuration Overview topic in the reference section from a topic in the ROOT module, use `xref:reference:config/server-configuration-overview.adoc`. To link from a topic in the reference section back to a topic in the ROOT module use the following syntax `xref:root:filename.adoc[Name of topic]`.
+For example, to link to the Server Configuration Overview topic in the reference section from a topic in the ROOT module, use `xref:reference:config/server-configuration-overview.adoc`. To link from a topic in the reference section back to a topic in the ROOT module use the following syntax `xref:ROOT:filename.adoc[Name of topic]`.
 
 # "See also" link sections
 
