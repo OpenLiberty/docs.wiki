@@ -60,12 +60,16 @@ See the [full AsciiDoc image syntax in the quick reference guide](https://asciid
 * Write link text to accurately reflect where the link will take the user.
 * Don't include monospaced text in link text. For example, use "[authFilter element](https://openliberty.io/docs/latest/reference/config/authFilter.html)" as link text, rather than "[`authFilter` element](https://openliberty.io/docs/latest/reference/config/authFilter.html)".
 * When linking to a guide, let the user know that the link takes them to a guide. For example, "To learn how to provide system and application metrics from a microservice with MicroProfile Metrics, check out the [Providing metrics from a microservice](https://openliberty.io/guides/microprofile-metrics.html) guide.").
-* When linking to a feature, include "feature" in the link text. For example, use "[Request Timing feature](https://openliberty.io/docs/latest/reference/feature/requestTiming-1.0.html)" as the link text to the Request Timing feature.
+* When linking to a feature, include "feature" in the link text. For example, use "the [Request Timing feature](https://openliberty.io/docs/latest/reference/feature/requestTiming-1.0.html)" as the link text to the Request Timing feature.
 
 ## Technical linking information
-* When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions. 
-* When linking to a configuration element (for `server.xml`), use the macro.
-* When linking to other topics in the OL docs, use relative links, for example, for Server Configuration Overview topic use `xref:reference:config/server-configuration-overview.adoc` (not absolute links).
+* When linking to the feature's generated feature topic, use the macro (without the version number unless it's relevant only to particular versions). The following example shows the macro for the Application security feature: 
+`feature:appSecurity[display=Application Security feature]`
+Unversioned feature macros default to the latest version of the feature. To target an earlier version, include the version number:
+`feature:featureName-x.x[display=Feature Name]`
+* When linking to a feature configuration element, use the macro: `config:elementName[display=elementName]`
+* When linking to other topics in the OL docs, use relative links, not absolute links. For example, For the MicroProfile Overview topic, use `xref:microprofile.adoc[MicroProfile Overview]`. Note that the main Open Liberty topics and the Reference section topics are in separate [Antora modules](https://docs.antora.org/antora/2.0/modules/), `ROOT` and `reference`. If you need to link from a topic in one module to a topic in a different module, you must include the module name, as well as any subfolders other than `/pages`, in the relative link. The `/pages` subfolder is part of the Antora framework and does not have to be included in the link. 
+For example, to link to the Server Configuration Overview topic in the reference section from a topic in the ROOT module, use `xref:reference:config/server-configuration-overview.adoc`. To link from a topic in the reference section back to a topic in the ROOT module use the following syntax `xref:root:filename.adoc[Name of topic]`.
 
 # "See also" link sections
 
