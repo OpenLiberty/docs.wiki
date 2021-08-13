@@ -6,6 +6,7 @@
 ["See also" links](#see-also-link-sections)  
 [Tables](#tables)  
 [Topic titles](#topic-titles)  
+[Special characters](#special-characters)
 
 ## Copyright
 * Include copyright information as the first line of the file (commented out).
@@ -125,7 +126,7 @@ The `[%header]` annotation specifies the first table row as the header. The titl
 
 ## Special characters
 
-Some special characters might be affected by our build processing. In these cases, you must determine the proper escape character to allow the special character to appear in the docs output. As we find them, we document these characters in this section
+Some special characters might be affected by our build processing. In these cases, you must determine the proper escape character to allow the special character to appear in the docs output. As we find them, we document these characters in this section.
 
 | character     | Escape syntax |
 | ----------- | ----------- |
