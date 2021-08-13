@@ -131,6 +131,7 @@ Some special characters might be affected by our build processing. In these case
 | character     | Escape syntax |
 | ----------- | ----------- |
 | +     | pass:[+]       |
+| \|     | \\|      |
 
 Additional resources:
 - Asciidoctor: [Escape and Prevent Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/prevent/) | [Special Character Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/special-characters/)
