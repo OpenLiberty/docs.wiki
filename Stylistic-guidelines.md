@@ -131,9 +131,9 @@ Some special characters might be affected by our build processing. In these case
 | character     | Escape syntax |
 | ----------- | ----------- |
 | +     | pass:[+]       |
-| \|     | \\|      |
+| \|     | \\\\|      |
 
 Additional resources:
-- Asciidoctor: [Escape and Prevent Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/prevent/) | [Special Character Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/special-characters/)
+- Asciidoctor: [Escape and Prevent Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/prevent/) | [Special Character Substitutions](https://docs.asciidoctor.org/asciidoc/latest/subs/special-characters/) | [Escape the cell separator](https://docs.asciidoctor.org/asciidoc/latest/tables/data-format/#escape-the-cell-separator)
 
 - Stack Overflow: [How to escape double plus plus sign “++” in Asciidoctor Asciidoc?](https://stackoverflow.com/questions/63917351/how-to-escape-double-plus-plus-sign-in-asciidoctor-asciidoc)
