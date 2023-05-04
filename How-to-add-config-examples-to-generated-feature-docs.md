@@ -8,9 +8,7 @@ The Examples section should be a task topic. If there is a valid need for a proc
 To create an **Examples** section for a page, complete the following steps. 
 
 1. Create a folder in the `modules/reference/pages/feature/` directory with the same name as the feature (for example, `modules/reference/pages/feature/federatedRegistry`). 
-2. In that folder, create an examples file named `examples.adoc`. You can also include an optional `description.adoc` file that provides an extended description after the generated first sentence in the topic. 
-
-For example: https://github.com/OpenLiberty/docs/blob/vNext/modules/reference/pages/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/latest/reference/feature/jdbc-4.3.html)
+2. In that folder, create an examples file named `examples.adoc`. You can also include an optional `description.adoc` file that provides an extended description after the generated first sentence in the topic. For example: https://github.com/OpenLiberty/docs/blob/vNext/modules/reference/pages/feature/jdbc/examples.adoc is included by the gen doc that builds [the JDBC feature doc](https://www.openliberty.io/docs/latest/reference/feature/jdbc-4.3.html)
 
 3. In the rare case that you need to create an example or description that is only valid for certain versions of a feature, include the feature version in the name of the folder, for example `modules/reference/pages/feature/federatedRegistry-1.0/examples.adoc`. If you need to create an example that is valid for multiple, but not all, versions of a feature, you must create a separate folder and `examples.adoc` file for each version of the feature where you want the example to appear. If an example only applies from a certain version forward, the file and directory must be manually copied and applied to any new versions. Copy the directory and file and change the directory name to reflect the new feature version, eg `mpOpenAPI-3.2`. At the time of this writing, the only feature this applies to is `mpOpenAPI 2.0` and later.
 
